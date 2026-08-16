@@ -1,8 +1,20 @@
 # 🗐 Supply Chain Research Series
 
-Welcome to my collection of independent research articles exploring logistics, supply chain management, global trade, sustainability, operational intelligence, and emerging economies.
+## About This Repository
 
-This repository documents my journey as an aspiring logistics researcher and supply chain professional. Through these publications, I aim to explore how logistics systems have evolved throughout history, how they shape modern civilization, and how innovation, analytics, and sustainability can contribute to their future development.
+This repository serves as a personal archive for research articles and analytical work developed around questions that connect business, technology, operations, and the systems that support them.
+
+This repository documents my journey as an aspiring logistics researcher and supply chain professional. The goal is not simply to document what I have learned, I aim to explore how logistics systems have evolved throughout history, how they shape modern civilization, and how innovation, analytics, and sustainability can contribute to their future development.
+
+## Areas of Interest
+
+* Supply Chain & Logistics
+* Global Trade
+* Technology & Digital Transformation
+* Business & Operations
+* Systems Thinking
+* Data & Analytics
+* Innovation
 
 ## Publications
 
@@ -19,14 +31,10 @@ A research-oriented article examining:
 * Data analytics and operational intelligence
 * The future of logistics in emerging economies
 
-## Future Topics
+## My Approach to Writing
 
-* Sustainable and Green Logistics
-* Artificial Intelligence in Supply Chains
-* Supply Chain Development in Emerging Economies
-* Logistics Innovation and Global Trade
-* Humanitarian and Development Logistics
+My work generally begins with a question:
 
-## About the Author
+**Understand the system → examine the evidence → identify the pattern → develop the insight.**
 
-Selasey Dick Junior Gbeddy is an aspiring author, emerging logistics researcher, and data analytics practitioner with interests in global trade, supply chain management, operational intelligence, and the modernization of logistics systems in emerging economies.
+This repository will continue to grow as I explore new questions and publish further work.
